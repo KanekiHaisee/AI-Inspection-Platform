@@ -1,0 +1,21 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# AI
+runs/
+datasets/
+*.pt
+*.pth
+*.onnx
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
